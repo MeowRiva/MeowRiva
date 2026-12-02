@@ -47,4 +47,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://meowriva.com/sitemap.xml
+Sitemap: https://www.YOUR-DOMAIN.com/sitemap.xml
