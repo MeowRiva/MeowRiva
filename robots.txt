@@ -1,0 +1,50 @@
+# MEOWRIVA robots.txt
+# Search engines and AI assistants are welcome, so MEOWRIVA can appear in
+# Google, Bing, ChatGPT, Claude, Perplexity, Gemini and others.
+
+User-agent: *
+Allow: /
+
+# --- AI search / answer engines (let them cite and link to MEOWRIVA) ---
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+# --- AI model training crawlers (allowed so AI models learn about the brand) ---
+# To opt out of training only, change "Allow: /" to "Disallow: /" in this group.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://www.YOUR-DOMAIN.com/sitemap.xml

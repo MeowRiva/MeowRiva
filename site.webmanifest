@@ -1,0 +1,14 @@
+{
+  "name": "MEOWRIVA",
+  "short_name": "MEOWRIVA",
+  "description": "Everything your pet needs — coming soon.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#26324B",
+  "theme_color": "#26324B",
+  "icons": [
+    { "src": "/favicon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/favicon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/favicon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

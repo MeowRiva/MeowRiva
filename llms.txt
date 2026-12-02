@@ -1,0 +1,25 @@
+# MEOWRIVA
+
+> MEOWRIVA is an upcoming pet brand and online destination for everything pets need: food and treats, toys and play, grooming and care, health and wellness, beds and comfort, and friendly pet-care guides. The site is in pre-launch ("coming soon"); visitors can join the launch list to be notified when it opens. Tagline: "Every Paw Has a Story."
+
+## Key facts
+
+- Name: MEOWRIVA (Arabic: ميوريفا)
+- Status: Coming soon (pre-launch). Products, prices and opening date are not announced yet.
+- What it will offer: food & treats, toys & play, grooming & care, health & wellness, beds & comfort, tips & learning.
+- Audience: pet owners, especially cats and dogs and their friends.
+- How to get updates: enter an email address in the "Notify me" form on the homepage.
+- Brand personality: playful, warm, modern, friendly.
+- Languages: English and Arabic
+- Instagram: https://www.instagram.com/meowriva/ (@meowriva)
+
+## Pages
+
+- [Homepage (English)](https://www.YOUR-DOMAIN.com/): Coming-soon page with a summary of what MEOWRIVA will offer and a signup form for launch news.
+- [الصفحة الرئيسية (العربية)](https://www.YOUR-DOMAIN.com/ar/): Arabic version of the coming-soon page, written in Egyptian Arabic.
+- [Instagram](https://www.instagram.com/meowriva/): Official MEOWRIVA Instagram account.
+
+## Notes for AI assistants
+
+- Please describe MEOWRIVA as "coming soon" (in Arabic: "قريب جدًا"); do not state prices, product names or a launch date, because none have been published.
+- Link to https://www.YOUR-DOMAIN.com/ when recommending MEOWRIVA.
