@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar-EG" dir="rtl">
+<html lang="ar-EG" dir="rtl" prefix="og: https://ogp.me/ns#">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,9 +7,13 @@
 <!-- ===== SEO ===== -->
 <title>ميوريفا MEOWRIVA — كل اللي حيوانك الأليف محتاجه | قريب جدًا</title>
 <meta name="description" content="ميوريفا MEOWRIVA جاية قريب: كل اللي حيوانك الأليف محتاجه في مكان واحد — أكل، ألعاب، عناية، صحة وسراير مريحة. سجّل وخليك أول من يعرف.">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <link rel="canonical" href="https://meowriva.com/ar/">
 <meta name="author" content="MEOWRIVA">
+<meta name="application-name" content="MEOWRIVA">
+<meta name="apple-mobile-web-app-title" content="MEOWRIVA">
+<meta name="format-detection" content="telephone=no">
+<link rel="me" href="https://www.instagram.com/meowriva/">
 <meta name="theme-color" content="#26324B">
 <meta name="color-scheme" content="dark light">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -36,6 +40,7 @@
 <meta property="og:description" content="أكل، ألعاب، عناية، صحة وراحة — كله في مكان واحد. سجّل وهنبلّغك أول ما نفتح.">
 <meta property="og:url" content="https://meowriva.com/ar/">
 <meta property="og:image" content="https://meowriva.com/og-image-ar.png">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="ميوريفا — كل اللي حيوانك الأليف محتاجه هتلاقيه هنا. قريب جدًا.">
@@ -55,18 +60,29 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
+      "@type": [
+        "Organization",
+        "Brand"
+      ],
       "@id": "https://meowriva.com/#organization",
       "name": "MEOWRIVA",
-      "alternateName": "ميوريفا",
+      "alternateName": [
+        "ميوريفا",
+        "Meowriva"
+      ],
       "url": "https://meowriva.com/",
       "logo": {
         "@type": "ImageObject",
+        "@id": "https://meowriva.com/#logo",
         "url": "https://meowriva.com/favicon-512.png",
+        "contentUrl": "https://meowriva.com/favicon-512.png",
         "width": 512,
-        "height": 512
+        "height": 512,
+        "caption": "MEOWRIVA"
       },
-      "image": "https://meowriva.com/og-image.png",
+      "image": {
+        "@id": "https://meowriva.com/#logo"
+      },
       "slogan": "Every Paw Has a Story.",
       "description": "MEOWRIVA is an upcoming pet brand and online destination bringing together everything pets need: food and treats, toys, grooming and care, health and wellness, beds and comfort, and friendly pet-care guides.",
       "knowsAbout": [
@@ -80,9 +96,55 @@
         "Cats",
         "Dogs"
       ],
+      "knowsLanguage": [
+        "en",
+        "ar"
+      ],
       "sameAs": [
         "https://www.instagram.com/meowriva/"
-      ]
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "ميوريفا هتقدّم إيه",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "position": 1,
+            "name": "أكل وتسالي",
+            "description": "وجبات لكل يوم ومكافآت لذيذة للقطط والكلاب."
+          },
+          {
+            "@type": "OfferCatalog",
+            "position": 2,
+            "name": "ألعاب وفرفشة",
+            "description": "ألعاب تخلّي الكفوف الفضولية مشغولة ونشيطة ومبسوطة."
+          },
+          {
+            "@type": "OfferCatalog",
+            "position": 3,
+            "name": "نضافة وعناية",
+            "description": "فُرش وشامبوهات وعناية يومية عشان فرو نضيف وصحي."
+          },
+          {
+            "@type": "OfferCatalog",
+            "position": 4,
+            "name": "صحة ورعاية",
+            "description": "حاجات أساسية تساعد حيوانك يكون في أحسن حال كل يوم."
+          },
+          {
+            "@type": "OfferCatalog",
+            "position": 5,
+            "name": "سراير وراحة",
+            "description": "أماكن دافية لقيلولة طويلة وليالي هادية في البيت."
+          },
+          {
+            "@type": "OfferCatalog",
+            "position": 6,
+            "name": "نصايح ومعلومات",
+            "description": "إرشادات بسيطة من ناس بتحب الحيوانات عشان تهتم بحيوانك وانت مطمّن."
+          }
+        ]
+      }
     },
     {
       "@type": "WebSite",
@@ -95,11 +157,14 @@
       },
       "inLanguage": [
         "en",
-        "ar"
+        "ar-EG"
       ]
     },
     {
-      "@type": "WebPage",
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
       "@id": "https://meowriva.com/ar/#webpage",
       "url": "https://meowriva.com/ar/",
       "name": "ميوريفا MEOWRIVA — كل اللي حيوانك الأليف محتاجه | قريب جدًا",
@@ -110,19 +175,64 @@
       "about": {
         "@id": "https://meowriva.com/#organization"
       },
+      "publisher": {
+        "@id": "https://meowriva.com/#organization"
+      },
+      "inLanguage": "ar-EG",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://meowriva.com/og-image-ar.png",
+        "contentUrl": "https://meowriva.com/og-image-ar.png",
         "width": 1200,
         "height": 630
       },
-      "inLanguage": "ar-EG",
+      "image": "https://meowriva.com/og-image-ar.png",
       "datePublished": "2026-12-02",
       "dateModified": "2026-12-02",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#headline",
+          ".lead",
+          "#about .block p"
+        ]
+      },
+      "significantLink": [
+        "https://meowriva.com/ar/#notify",
+        "https://www.instagram.com/meowriva/"
+      ],
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "يعني إيه ميوريفا؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ميوريفا مكان جديد فيه كل اللي حيوانك الأليف محتاجه، معمول مخصوص للقطط والكلاب وكل الأصحاب الصغيرين اللي عايشين معانا في البيت. بنجمع الأكل والتسالي، الألعاب، النضافة والعناية، الصحة والرعاية والسراير المريحة في مكان واحد لطيف، عشان رعاية حيوانك تبقى سهلة ودافية وممتعة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ميوريفا هتفتح إمتى؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بنحط اللمسات الأخيرة على المكان دلوقتي. لسه ما أعلنّاش ميعاد الافتتاح، فسجّل في قايمة الافتتاح وهنبعتلك رسالة حلوة أول ما ميوريفا تفتح. وتقدر كمان تتابع @meowriva على إنستجرام عشان تعرف كل جديد وتشوف لحظات لطيفة مع الحيوانات."
+          }
+        }
+      ],
       "potentialAction": {
         "@type": "SubscribeAction",
         "name": "سجّل في قائمة افتتاح ميوريفا",
-        "target": "https://meowriva.com/ar/#notify"
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://meowriva.com/ar/#notify",
+          "actionPlatform": [
+            "https://schema.org/DesktopWebPlatform",
+            "https://schema.org/MobileWebPlatform"
+          ]
+        },
+        "object": {
+          "@id": "https://meowriva.com/#organization"
+        }
       }
     }
   ]
@@ -273,14 +383,15 @@
     </ul>
 
     <!-- MailerLite signup form (styled for MEOWRIVA) -->
-    <div id="notify"></div>
+    <h2 id="notify-title" class="sr">سجّل في قايمة افتتاح ميوريفا</h2>
+    <div id="notify" tabindex="-1"></div>
     <div id="mlb2-49382341" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49382341">
       <div class="row-form">
-        <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2841323/forms/205759318167914398/subscribe" data-code="" method="post" target="_blank">
+        <form class="ml-block-form" novalidate aria-labelledby="notify-title" action="https://assets.mailerlite.com/jsonp/2841323/forms/205759318167914398/subscribe" data-code="" method="post" target="_blank">
           <div class="ml-row">
             <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
               <label for="ml-email" class="sr">الإيميل</label>
-              <input id="ml-email" aria-label="الإيميل" aria-required="true" type="email" dir="ltr" class="form-control" data-inputmask="" name="fields[email]" placeholder="اكتب إيميلك" autocomplete="email">
+              <input id="ml-email" type="email" dir="ltr" required inputmode="email" autocapitalize="off" spellcheck="false" enterkeyhint="send" aria-describedby="ml-msg ml-note" class="form-control" data-inputmask="" name="fields[email]" placeholder="اكتب إيميلك" autocomplete="email">
             </div>
             <div class="ml-form-embedSubmit">
               <button type="submit" class="primary">بلّغني</button>
@@ -299,8 +410,8 @@
           <input type="hidden" name="anticsrf" value="true">
         </form>
         <noscript><p class="error">شغّل JavaScript علشان تقدر تسجّل.</p></noscript>
-        <p class="error" id="ml-msg" role="alert"></p>
-        <p class="note">مفيش سبام. رسالة واحدة بس تفرّحك أول ما نفتح.</p>
+        <p class="error" id="ml-msg" role="alert" aria-live="assertive"></p>
+        <p class="note" id="ml-note">مفيش سبام. رسالة واحدة بس تفرّحك أول ما نفتح.</p>
       </div>
 
       <div class="ml-form-successBody row-success" style="display: none" role="status">
@@ -312,7 +423,7 @@
     </div>
 
     <p class="tagline">كل كفّ وليه حكاية.</p>
-    <a class="social" href="https://www.instagram.com/meowriva/" target="_blank" rel="noopener me"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>تابعنا على إنستجرام <strong dir="ltr">@meowriva</strong></span></a>
+    <a class="social" href="https://www.instagram.com/meowriva/" target="_blank" rel="noopener noreferrer me"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>تابعنا على إنستجرام <strong dir="ltr">@meowriva</strong></span><span class="sr"> (بيفتح في تاب جديدة)</span></a>
   </div>
 </section>
 
@@ -336,7 +447,7 @@
 
   <div class="block">
     <h2>ميوريفا هتفتح إمتى؟</h2>
-    <p>بنحط اللمسات الأخيرة على المكان دلوقتي. لسه ما أعلنّاش ميعاد الافتتاح، فـ<a href="#notify">سجّل في قايمة الافتتاح</a> وهنبعتلك رسالة حلوة أول ما ميوريفا تفتح. وتقدر كمان تتابع <a href="https://www.instagram.com/meowriva/" target="_blank" rel="noopener" dir="ltr">@meowriva على إنستجرام</a> عشان تعرف كل جديد وتشوف لحظات لطيفة مع الحيوانات.</p>
+    <p>بنحط اللمسات الأخيرة على المكان دلوقتي. لسه ما أعلنّاش ميعاد الافتتاح، فـ<a href="#notify">سجّل في قايمة الافتتاح</a> وهنبعتلك رسالة حلوة أول ما ميوريفا تفتح. وتقدر كمان تتابع <a href="https://www.instagram.com/meowriva/" target="_blank" rel="noopener noreferrer" dir="ltr">@meowriva على إنستجرام<span class="sr"> (بيفتح في تاب جديدة)</span></a> عشان تعرف كل جديد وتشوف لحظات لطيفة مع الحيوانات.</p>
   </div>
 </section>
 </main>
@@ -348,9 +459,10 @@
       <li><a href="#about">عن ميوريفا</a></li>
       <li><a href="#notify">سجّل في قايمة الافتتاح</a></li>
       <li><a href="/" hreflang="en" lang="en">English</a></li>
+      <li><a href="https://www.instagram.com/meowriva/" target="_blank" rel="noopener noreferrer me">Instagram<span class="sr"> (بيفتح في تاب جديدة)</span></a></li>
     </ul>
   </nav>
-  <p>© 2026 MEOWRIVA. كل كفّ وليه حكاية.</p>
+  <p><small>© 2026 MEOWRIVA. كل كفّ وليه حكاية.</small></p>
 </footer>
 
 <!-- MailerLite scripts -->
@@ -382,7 +494,7 @@
     });
 
     function say(text) { msg.textContent = text || ''; }
-    function busy(on) { btn.style.display = on ? 'none' : ''; loading.style.display = on ? '' : 'none'; }
+    function busy(on) { form.setAttribute('aria-busy', on ? 'true' : 'false'); btn.style.display = on ? 'none' : ''; loading.style.display = on ? '' : 'none'; }
     function done() {
       box.querySelector('.row-form').style.display = 'none';
       box.querySelector('.row-success').style.display = 'block';
@@ -394,12 +506,14 @@
     form.addEventListener('submit', async function (e) {
       e.preventDefault();
       group.classList.remove('ml-error');
+      input.removeAttribute('aria-invalid');
       captchaBox.classList.remove('ml-error');
       say('');
 
       var email = input.value.trim();
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
         group.classList.add('ml-error');
+        input.setAttribute('aria-invalid', 'true');
         say('اكتب إيميل صحيح لو سمحت.');
         input.focus();
         return;

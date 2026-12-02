@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,9 +7,13 @@
 <!-- ===== SEO ===== -->
 <title>MEOWRIVA — Everything Your Pet Needs | Coming Soon</title>
 <meta name="description" content="MEOWRIVA is coming soon: everything your pet needs in one friendly place — food, toys, grooming, health and cozy beds. Join the launch list.">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <link rel="canonical" href="https://meowriva.com/">
 <meta name="author" content="MEOWRIVA">
+<meta name="application-name" content="MEOWRIVA">
+<meta name="apple-mobile-web-app-title" content="MEOWRIVA">
+<meta name="format-detection" content="telephone=no">
+<link rel="me" href="https://www.instagram.com/meowriva/">
 <meta name="theme-color" content="#26324B">
 <meta name="color-scheme" content="dark light">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -36,6 +40,7 @@
 <meta property="og:description" content="Food, toys, grooming, health and comfort — all in one friendly place. Join the list to hear first when we launch.">
 <meta property="og:url" content="https://meowriva.com/">
 <meta property="og:image" content="https://meowriva.com/og-image.png">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="MEOWRIVA — Everything your pet needs will be here. Coming soon.">
@@ -55,18 +60,29 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
+      "@type": [
+        "Organization",
+        "Brand"
+      ],
       "@id": "https://meowriva.com/#organization",
       "name": "MEOWRIVA",
-      "alternateName": "ميوريفا",
+      "alternateName": [
+        "ميوريفا",
+        "Meowriva"
+      ],
       "url": "https://meowriva.com/",
       "logo": {
         "@type": "ImageObject",
+        "@id": "https://meowriva.com/#logo",
         "url": "https://meowriva.com/favicon-512.png",
+        "contentUrl": "https://meowriva.com/favicon-512.png",
         "width": 512,
-        "height": 512
+        "height": 512,
+        "caption": "MEOWRIVA"
       },
-      "image": "https://meowriva.com/og-image.png",
+      "image": {
+        "@id": "https://meowriva.com/#logo"
+      },
       "slogan": "Every Paw Has a Story.",
       "description": "MEOWRIVA is an upcoming pet brand and online destination bringing together everything pets need: food and treats, toys, grooming and care, health and wellness, beds and comfort, and friendly pet-care guides.",
       "knowsAbout": [
@@ -80,9 +96,55 @@
         "Cats",
         "Dogs"
       ],
+      "knowsLanguage": [
+        "en",
+        "ar"
+      ],
       "sameAs": [
         "https://www.instagram.com/meowriva/"
-      ]
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "What MEOWRIVA will offer",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "position": 1,
+            "name": "Food & Treats",
+            "description": "Everyday meals and tasty rewards for cats and dogs."
+          },
+          {
+            "@type": "OfferCatalog",
+            "position": 2,
+            "name": "Toys & Play",
+            "description": "Toys that keep curious paws busy, active and happy."
+          },
+          {
+            "@type": "OfferCatalog",
+            "position": 3,
+            "name": "Grooming & Care",
+            "description": "Brushes, shampoos and everyday care for a clean, healthy coat."
+          },
+          {
+            "@type": "OfferCatalog",
+            "position": 4,
+            "name": "Health & Wellness",
+            "description": "Essentials that help your pet feel their best every day."
+          },
+          {
+            "@type": "OfferCatalog",
+            "position": 5,
+            "name": "Beds & Comfort",
+            "description": "Cozy spots for long naps and quiet nights at home."
+          },
+          {
+            "@type": "OfferCatalog",
+            "position": 6,
+            "name": "Tips & Learning",
+            "description": "Friendly guides from pet lovers to help you care for your pet with confidence."
+          }
+        ]
+      }
     },
     {
       "@type": "WebSite",
@@ -95,11 +157,14 @@
       },
       "inLanguage": [
         "en",
-        "ar"
+        "ar-EG"
       ]
     },
     {
-      "@type": "WebPage",
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
       "@id": "https://meowriva.com/#webpage",
       "url": "https://meowriva.com/",
       "name": "MEOWRIVA — Everything Your Pet Needs | Coming Soon",
@@ -110,19 +175,64 @@
       "about": {
         "@id": "https://meowriva.com/#organization"
       },
+      "publisher": {
+        "@id": "https://meowriva.com/#organization"
+      },
+      "inLanguage": "en",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://meowriva.com/og-image.png",
+        "contentUrl": "https://meowriva.com/og-image.png",
         "width": 1200,
         "height": 630
       },
-      "inLanguage": "en",
+      "image": "https://meowriva.com/og-image.png",
       "datePublished": "2026-12-02",
       "dateModified": "2026-12-02",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#headline",
+          ".lead",
+          "#about .block p"
+        ]
+      },
+      "significantLink": [
+        "https://meowriva.com/#notify",
+        "https://www.instagram.com/meowriva/"
+      ],
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is MEOWRIVA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MEOWRIVA is a new home for everything your pet needs, made for the cats, dogs and other little friends who share our homes. We are bringing pet food and treats, toys, grooming and care, health and wellness essentials and cozy beds together in one friendly place, so caring for your pet feels simple, warm and fun."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When does MEOWRIVA open?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We are putting the final whiskers on the store right now. The opening date has not been announced yet, so join the launch list and we will send you one happy hello the moment MEOWRIVA opens. You can also follow @meowriva on Instagram for news and cute pet moments."
+          }
+        }
+      ],
       "potentialAction": {
         "@type": "SubscribeAction",
         "name": "Join the MEOWRIVA launch list",
-        "target": "https://meowriva.com/#notify"
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://meowriva.com/#notify",
+          "actionPlatform": [
+            "https://schema.org/DesktopWebPlatform",
+            "https://schema.org/MobileWebPlatform"
+          ]
+        },
+        "object": {
+          "@id": "https://meowriva.com/#organization"
+        }
       }
     }
   ]
@@ -261,14 +371,15 @@
     </ul>
 
     <!-- MailerLite signup form (styled for MEOWRIVA) -->
-    <div id="notify"></div>
+    <h2 id="notify-title" class="sr">Join the MEOWRIVA launch list</h2>
+    <div id="notify" tabindex="-1"></div>
     <div id="mlb2-49382341" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49382341">
       <div class="row-form">
-        <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2841323/forms/205759318167914398/subscribe" data-code="" method="post" target="_blank">
+        <form class="ml-block-form" novalidate aria-labelledby="notify-title" action="https://assets.mailerlite.com/jsonp/2841323/forms/205759318167914398/subscribe" data-code="" method="post" target="_blank">
           <div class="ml-row">
             <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
               <label for="ml-email" class="sr">Email address</label>
-              <input id="ml-email" aria-label="email" aria-required="true" type="email" dir="ltr" class="form-control" data-inputmask="" name="fields[email]" placeholder="Your email address" autocomplete="email">
+              <input id="ml-email" type="email" required inputmode="email" autocapitalize="off" spellcheck="false" enterkeyhint="send" aria-describedby="ml-msg ml-note" dir="ltr" class="form-control" data-inputmask="" name="fields[email]" placeholder="Your email address" autocomplete="email">
             </div>
             <div class="ml-form-embedSubmit">
               <button type="submit" class="primary">Notify me</button>
@@ -287,8 +398,8 @@
           <input type="hidden" name="anticsrf" value="true">
         </form>
         <noscript><p class="error">Please turn on JavaScript to join the launch list.</p></noscript>
-        <p class="error" id="ml-msg" role="alert"></p>
-        <p class="note">No spam. Just one happy hello when we launch.</p>
+        <p class="error" id="ml-msg" role="alert" aria-live="assertive"></p>
+        <p class="note" id="ml-note">No spam. Just one happy hello when we launch.</p>
       </div>
 
       <div class="ml-form-successBody row-success" style="display: none" role="status">
@@ -300,7 +411,7 @@
     </div>
 
     <p class="tagline">Every Paw Has a Story.</p>
-    <a class="social" href="https://www.instagram.com/meowriva/" target="_blank" rel="noopener me"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Follow <strong>@meowriva</strong> on Instagram</span></a>
+    <a class="social" href="https://www.instagram.com/meowriva/" target="_blank" rel="noopener noreferrer me"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Follow <strong>@meowriva</strong> on Instagram</span><span class="sr"> (opens in a new tab)</span></a>
   </div>
 </section>
 
@@ -324,7 +435,7 @@
 
   <div class="block">
     <h2>When does MEOWRIVA open?</h2>
-    <p>We are putting the final whiskers on the store right now. The opening date has not been announced yet, so <a href="#notify">join the launch list</a> and we will send you one happy hello the moment MEOWRIVA opens. You can also follow <a href="https://www.instagram.com/meowriva/" target="_blank" rel="noopener">@meowriva on Instagram</a> for news and cute pet moments.</p>
+    <p>We are putting the final whiskers on the store right now. The opening date has not been announced yet, so <a href="#notify">join the launch list</a> and we will send you one happy hello the moment MEOWRIVA opens. You can also follow <a href="https://www.instagram.com/meowriva/" target="_blank" rel="noopener noreferrer">@meowriva on Instagram<span class="sr"> (opens in a new tab)</span></a> for news and cute pet moments.</p>
   </div>
 </section>
 </main>
@@ -336,9 +447,10 @@
       <li><a href="#about">About MEOWRIVA</a></li>
       <li><a href="#notify">Join the launch list</a></li>
       <li><a href="/ar/" hreflang="ar" lang="ar">العربية</a></li>
+      <li><a href="https://www.instagram.com/meowriva/" target="_blank" rel="noopener noreferrer me">Instagram<span class="sr"> (opens in a new tab)</span></a></li>
     </ul>
   </nav>
-  <p>© 2026 MEOWRIVA. Every Paw Has a Story.</p>
+  <p><small>© 2026 MEOWRIVA. Every Paw Has a Story.</small></p>
 </footer>
 
 <!-- MailerLite scripts -->
@@ -370,7 +482,7 @@
     });
 
     function say(text) { msg.textContent = text || ''; }
-    function busy(on) { btn.style.display = on ? 'none' : ''; loading.style.display = on ? '' : 'none'; }
+    function busy(on) { form.setAttribute('aria-busy', on ? 'true' : 'false'); btn.style.display = on ? 'none' : ''; loading.style.display = on ? '' : 'none'; }
     function done() {
       box.querySelector('.row-form').style.display = 'none';
       box.querySelector('.row-success').style.display = 'block';
@@ -382,12 +494,14 @@
     form.addEventListener('submit', async function (e) {
       e.preventDefault();
       group.classList.remove('ml-error');
+      input.removeAttribute('aria-invalid');
       captchaBox.classList.remove('ml-error');
       say('');
 
       var email = input.value.trim();
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
         group.classList.add('ml-error');
+        input.setAttribute('aria-invalid', 'true');
         say('Please enter a valid email address.');
         input.focus();
         return;
